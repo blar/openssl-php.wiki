@@ -1,4 +1,4 @@
-How to create a **private key** and a **ca certificate** to sign other **certificate signing requests**.
+How to create a **private key** and a **ca certificate** to [sign certificate signing requests](https://github.com/blar/openssl/wiki/Sign-a-certificate-signing-request).
 
 ## Create a private key
 
@@ -28,4 +28,3 @@ How to create a **private key** and a **ca certificate** to sign other **certifi
     $certificate = $signer->selfSign($csr);
     // Export the private key to use it later.
     $certificate->exportToFile('ca_certificate.pem');
-
