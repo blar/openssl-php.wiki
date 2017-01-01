@@ -1,5 +1,3 @@
-# Certificate authority
-
 How to create a **private key** and a **ca certificate** to sign other **certificate signing requests**.
 
 ## Create a private key
