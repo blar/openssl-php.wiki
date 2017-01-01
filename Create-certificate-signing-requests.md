@@ -15,4 +15,4 @@
     $generator->setSubject($subject);
     $csr = $generator->generate();
 
-Now you can export your **csr** with `$csr->exportToFile('MyFirstCertificate.csr');` to a file and send it to a certificate authority.
+Now you can export your **csr** with `$csr->exportToFile('MyFirstCertificate.csr');` to a file and send it to a certificate authority or sign it yourself with your own [certificate authority](https://github.com/blar/openssl/wiki/Certificate-authority)
