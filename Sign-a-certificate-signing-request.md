@@ -1,3 +1,5 @@
+Steps to sign a **certificate signing request** with a previous created [certification authority](https://github.com/blar/openssl/wiki/Certificate-authority).
+
 ## Load the private key of your certificate authority
 
     $caPrivateKey = PrivateKey::loadFromFileName('ca_privatekey.pem');
