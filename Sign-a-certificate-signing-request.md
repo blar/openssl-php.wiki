@@ -6,7 +6,7 @@ Steps to sign a **certificate signing request** with a previous created [certifi
 
 ## Load the certificate of your certificate authority
 
-    $caCertificate = Certificate::loadFromFileName('ca_certificate.pem');
+    $caCertificate = Certificate::createFromFileName('ca_certificate.pem');
 
 ## Create the signer
 
